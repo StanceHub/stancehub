@@ -17,8 +17,8 @@
   },
   "dependencies": {
     "@stancehub/shared": "workspace:*",
-    "drizzle-orm": "^0.45.2",
-    "postgres": "^3.4.7"
+    "drizzle-orm": "^0.45.4",
+    "postgres": "^3.4.10"
   },
   "devDependencies": {
     "@types/node": "^22.15.30",
